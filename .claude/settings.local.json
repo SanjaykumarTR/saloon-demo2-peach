@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const fm = require\\(''./node_modules/framer-motion''\\); console.log\\(typeof fm.animate\\)\")",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
